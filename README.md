@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I am a front-end developer constantly seeking opportunities to showcase my potential, creativity, and ability to turn ideas into real-world solutions through programming and innovation. I am currently participating in Sebrae’s SuperNova project, building a startup with my team, and gradually developing several projects—including a global music platform, two apps, and a war game. I am also deepening my knowledge of JavaScript and am about to start learning React. 💻⚡👨‍💻🌐🔥</p>
+<p align="left">I am a front-end developer constantly seeking opportunities to showcase my potential, creativity, and ability to turn ideas into real-world solutions through programming and innovation. I am currently participating in building a global music platform, two apps, and a war game. 💻⚡👨‍💻🌐🔥</p>
 
 ###
 
